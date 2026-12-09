@@ -1,0 +1,55 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dkBg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#1E222B"/>
+    </linearGradient>
+    <radialGradient id="dkGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 375) rotate(90) scale(360 540)">
+      <stop offset="0%" stop-color="#A3E635" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#A3E635" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" rx="24" fill="url(#dkBg)"/>
+  <rect width="1200" height="750" rx="24" fill="url(#dkGlow)"/>
+
+  <!-- Document Stack Visualization -->
+  <rect x="120" y="96" width="960" height="558" rx="22" fill="#171B22" stroke="#FFFFFF" stroke-opacity="0.1"/>
+
+  <rect x="168" y="144" width="276" height="462" rx="16" fill="#202630" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="196" y="190" fill="#A3E635" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="2">DOCUMENT SYSTEM</text>
+  <text x="196" y="228" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="26" font-weight="700">DOKUMENKITA</text>
+  <rect x="196" y="264" width="220" height="44" rx="10" fill="#151920" stroke="#A3E635" stroke-opacity="0.35"/>
+  <rect x="196" y="324" width="220" height="44" rx="10" fill="#151920"/>
+  <rect x="196" y="384" width="220" height="44" rx="10" fill="#151920"/>
+  <rect x="196" y="444" width="220" height="44" rx="10" fill="#151920"/>
+  <text x="196" y="574" fill="#7C8490" font-family="system-ui, sans-serif" font-size="11">dokumenkita.com</text>
+
+  <!-- Central Document Sheet -->
+  <rect x="484" y="144" width="548" height="462" rx="16" fill="#202630" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <rect x="524" y="182" width="160" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.85"/>
+  <rect x="900" y="178" width="92" height="24" rx="12" fill="#A3E635" fill-opacity="0.2"/>
+
+  <rect x="524" y="226" width="468" height="1" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="524" y="254" width="420" height="12" rx="6" fill="#AAB0B8" fill-opacity="0.45"/>
+  <rect x="524" y="282" width="468" height="12" rx="6" fill="#AAB0B8" fill-opacity="0.3"/>
+  <rect x="524" y="310" width="380" height="12" rx="6" fill="#AAB0B8" fill-opacity="0.3"/>
+
+  <!-- Approval Pipeline Nodes -->
+  <rect x="524" y="366" width="136" height="110" rx="12" fill="#151920" stroke="#A3E635" stroke-opacity="0.4"/>
+  <circle cx="592" cy="406" r="14" fill="#A3E635" fill-opacity="0.2" stroke="#A3E635" stroke-width="2"/>
+  <rect x="552" y="438" width="80" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.7"/>
+
+  <line x1="660" y1="421" x2="690" y2="421" stroke="#A3E635" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <rect x="690" y="366" width="136" height="110" rx="12" fill="#151920" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <circle cx="758" cy="406" r="14" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="2"/>
+  <rect x="718" y="438" width="80" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.55"/>
+
+  <line x1="826" y1="421" x2="856" y2="421" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <rect x="856" y="366" width="136" height="110" rx="12" fill="#151920" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <circle cx="924" cy="406" r="14" fill="#A3E635" fill-opacity="0.18" stroke="#A3E635" stroke-opacity="0.6" stroke-width="2"/>
+  <rect x="884" y="438" width="80" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.55"/>
+
+  <text x="524" y="574" fill="#7C8490" font-family="system-ui, sans-serif" font-size="12">CONCEPT PREVIEW PLACEHOLDER — REPLACE WITH PRODUCT SCREENSHOT</text>
+</svg>

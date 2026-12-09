@@ -1,0 +1,56 @@
+<svg width="720" height="860" viewBox="0 0 720 860" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="720" y2="860" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C2028"/>
+      <stop offset="55%" stop-color="#15181F"/>
+      <stop offset="100%" stop-color="#111318"/>
+    </linearGradient>
+    <radialGradient id="accentGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(520 210) rotate(130) scale(420 420)">
+      <stop offset="0%" stop-color="#A3E635" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A3E635" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="110" y1="120" x2="610" y2="740" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A3E635" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#A3E635" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="720" height="860" rx="28" fill="url(#bgGrad)"/>
+  <rect width="720" height="860" rx="28" fill="url(#accentGlow)"/>
+
+  <!-- Architectural Grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1">
+    <line x1="120" y1="0" x2="120" y2="860"/>
+    <line x1="240" y1="0" x2="240" y2="860"/>
+    <line x1="360" y1="0" x2="360" y2="860"/>
+    <line x1="480" y1="0" x2="480" y2="860"/>
+    <line x1="600" y1="0" x2="600" y2="860"/>
+    <line x1="0" y1="172" x2="720" y2="172"/>
+    <line x1="0" y1="344" x2="720" y2="344"/>
+    <line x1="0" y1="516" x2="720" y2="516"/>
+    <line x1="0" y1="688" x2="720" y2="688"/>
+  </g>
+
+  <!-- Abstract Executive Silhouette Frame -->
+  <rect x="88" y="88" width="544" height="684" rx="22" stroke="url(#frameGrad)" stroke-width="1.5"/>
+
+  <!-- Geometric Crest Rings -->
+  <circle cx="360" cy="360" r="168" stroke="#A3E635" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <circle cx="360" cy="360" r="126" fill="#202630" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <!-- Executive Monogram -->
+  <text x="360" y="382" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="88" font-weight="700" letter-spacing="4">RR</text>
+  <rect x="312" y="410" width="96" height="3" rx="1.5" fill="#A3E635"/>
+
+  <!-- Replace Photo Marker -->
+  <rect x="176" y="592" width="368" height="96" rx="14" fill="#111318" fill-opacity="0.82" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="360" y="632" text-anchor="middle" fill="#A3E635" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600" letter-spacing="2.5">EXECUTIVE PORTRAIT PLACEHOLDER</text>
+  <text x="360" y="660" text-anchor="middle" fill="#AAB0B8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">Replace in public/images/ &amp; src/data/profile.ts</text>
+
+  <!-- Corner Technical Accents -->
+  <path d="M52 84V52H84" stroke="#A3E635" stroke-width="2" stroke-linecap="round"/>
+  <path d="M668 84V52H636" stroke="#A3E635" stroke-width="2" stroke-linecap="round"/>
+  <path d="M52 776V808H84" stroke="#A3E635" stroke-width="2" stroke-linecap="round"/>
+  <path d="M668 776V808H636" stroke="#A3E635" stroke-width="2" stroke-linecap="round"/>
+</svg>
